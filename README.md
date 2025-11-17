@@ -256,6 +256,3 @@ npm run test:coverage
 
 MIT License - см. LICENSE файл для деталей.
 
-## Контакты
-
-Для вопросов и поддержки: [ваш email] или GitHub Issues.
